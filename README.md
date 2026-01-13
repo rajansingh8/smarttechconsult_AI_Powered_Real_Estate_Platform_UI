@@ -1,0 +1,1 @@
+# smarttechconsult_AI_Powered_Real_Estate_Platform_UI
